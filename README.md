@@ -68,37 +68,35 @@ Berikut merupakan beberapa tampilan antarmuka dari Teyvat Database.
 
 Halaman utama yang menjadi pusat navigasi untuk menjelajahi berbagai informasi Genshin Impact.
 
-![Homepage Preview](docs/screenshots/homepage.png)
+<img width="1895" height="895" alt="image" src="https://github.com/user-attachments/assets/a2bd14b1-4fa4-4524-8798-bbff0ff494c1" />
+
 
 ### 🏹 Character Database
 
 Menampilkan daftar karakter Genshin Impact yang dilengkapi dengan informasi elemen, rarity, dan fitur pencarian.
 
-![Character Database Preview](docs/screenshots/characters.png)
+<img width="1891" height="900" alt="image" src="https://github.com/user-attachments/assets/8def67d1-fd1d-42af-a62e-9ed5b8ec57e9" />
+
 
 ### 👤 Character Detail
 
 Menampilkan informasi detail karakter, mulai dari statistik, talent, constellation, hingga rekomendasi build.
 
-![Character Detail Preview](docs/screenshots/character-detail.png)
+<img width="1897" height="906" alt="image" src="https://github.com/user-attachments/assets/32681511-0146-4504-9e8c-b037a461f4c6" />
+
 
 ### ⚔️ Weapon Database
 
 Menampilkan koleksi senjata beserta informasi statistik, rarity, dan kemampuan khususnya.
 
-![Weapon Database Preview](docs/screenshots/weapons.png)
+<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/0631aa0e-5755-400e-b387-aa87732bd56b" />
+
 
 ### 🏆 Tier List
 
 Menampilkan pengelompokan karakter berdasarkan tier dan mode evaluasi yang tersedia.
 
-![Tier List Preview](docs/screenshots/tier-list.png)
-
-### ⚙️ Admin Dashboard
-
-Menampilkan halaman administrasi untuk mengelola database dan konten website.
-
-![Admin Dashboard Preview](docs/screenshots/admin-dashboard.png)
+<img width="1892" height="905" alt="image" src="https://github.com/user-attachments/assets/b22cdeaf-67a2-4c18-995c-31f179474531" />
 
 ---
 
