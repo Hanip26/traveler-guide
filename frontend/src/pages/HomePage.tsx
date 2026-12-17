@@ -180,12 +180,12 @@ export function HomePage() {
         {activeHero && (
           <div
             key={`splash-${activeHero.slug}`}
-            className="animate-hero-splash pointer-events-none absolute inset-0 lg:left-[36%] lg:right-[-8%]"
+            className="animate-hero-splash pointer-events-none absolute inset-x-0 top-0 h-96 lg:inset-0 lg:h-auto lg:left-[36%] lg:right-[-8%]"
           >
             <img
               src={activeHero.portraitUrl ?? activeHero.iconUrl ?? ''}
               alt=""
-              className="h-full w-full object-cover object-top opacity-70 brightness-110 contrast-105 saturate-110 drop-shadow-[0_12px_36px_rgba(0,0,0,0.65)] sm:opacity-85 lg:scale-110 lg:object-contain lg:object-center lg:opacity-100"
+              className="h-full w-full object-cover object-center [mask-image:linear-gradient(to_bottom,black_70%,transparent)] lg:[mask-image:none] opacity-90 brightness-110 contrast-105 saturate-110 drop-shadow-[0_12px_36px_rgba(0,0,0,0.65)] lg:scale-110 lg:object-contain lg:object-center lg:opacity-100"
             />
           </div>
         )}
@@ -197,7 +197,7 @@ export function HomePage() {
             background:
               'linear-gradient(90deg, #090e1a 0%, rgba(9, 14, 26, 0.85) 26%, rgba(9, 14, 26, 0.35) 45%, rgba(9, 14, 26, 0) 62%)',
           }}
-          className="pointer-events-none absolute inset-0"
+          className="pointer-events-none absolute inset-0 hidden lg:block"
         />
         <div
           aria-hidden="true"
@@ -211,7 +211,7 @@ export function HomePage() {
         {/* Main Hero Content aligned to container */}
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-4rem)] max-w-7xl flex-col justify-between gap-8 px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
           {/* Top / Left Text Column */}
-          <div className="my-auto max-w-lg space-y-5">
+          <div className="my-auto max-w-lg space-y-5 pt-72 lg:pt-0">
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[var(--border-gold)] bg-[var(--bg-glass)] px-3.5 py-1 text-xs font-medium text-[var(--accent-gold-bright)] backdrop-blur-sm">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               <span>
