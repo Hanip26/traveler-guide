@@ -42,25 +42,6 @@
 
 ---
 
-# 🌌 Teyvat Database
-
-### Genshin Impact Community Database & Tier List
-
-<p align="center">
-  <strong>Explore Teyvat, Discover Everything.</strong>
-</p>
-
-<p align="center">
-  Aplikasi web database komunitas Genshin Impact untuk membantu pemain menemukan informasi karakter, senjata, artifact, material, rekomendasi build, komposisi tim, dan tier list dalam satu platform.
-</p>
-
-<p align="center">
-  <a href="https://glorious-rejoicing-production-cc77b32b.up.railway.app/">🌐 Live Website</a> •
-  <a href="https://github.com/Hanip26/traveler-guide">📂 GitHub Repository</a>
-</p>
-
----
-
 ## 📖 Tentang Proyek
 
 **Teyvat Database** merupakan aplikasi web berbasis full-stack yang dikembangkan untuk menjadi pusat informasi bagi pemain Genshin Impact.
