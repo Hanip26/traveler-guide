@@ -1,3 +1,47 @@
+
+# 🌌 Teyvat Database
+
+### Genshin Impact Community Database & Tier List
+
+<p align="center">
+  <strong>Explore Teyvat, Discover Everything.</strong>
+</p>
+
+<p align="center">
+  <a href="https://glorious-rejoicing-production-cc77b32b.up.railway.app/">
+    🌐 Live Website
+  </a>
+  •
+  <a href="https://github.com/Hanip26/traveler-guide">
+    📂 GitHub Repository
+  </a>
+</p>
+
+---
+
+### 🚀 Built With
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,tailwind,vite,bun,mysql" alt="Technology Stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Hono-Backend-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-Database_ORM-C5F74F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Railway-Deployment-7B61FF?style=for-the-badge" />
+</p>
+
+---
+
+<p align="center">
+  Aplikasi web database komunitas Genshin Impact
+  untuk membantu pemain menemukan informasi karakter,
+  senjata, artifact, material, rekomendasi build,
+  komposisi tim, dan tier list.
+</p>
+
+---
+
 # 🌌 Teyvat Database
 
 ### Genshin Impact Community Database & Tier List
